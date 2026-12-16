@@ -1,0 +1,5 @@
+# app-ads.txt for orbitalcreation apps
+# Idle Survival: Ember Camp and other orbitalcreation apps.
+# TODO: replace pub-0000000000000000 with your AdMob publisher ID.
+# Get the exact line from AdMob: Apps > View all apps > app-ads.txt.
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
